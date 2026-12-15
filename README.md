@@ -6,24 +6,20 @@
 
 ---
 
-## 快速打开与编译
+## 快速编译与运行
 
-本项目已经为你预先编译打包好了开箱即用的原生应用包，**无需安装庞大的 Xcode.app** 即可直接运行：
+需要 macOS 14 及以上系统。仓库仅包含纯净源代码与资源，**无需安装庞大的完整版 Xcode**（仅需系统自带或 `xcode-select --install` 安装的 Command Line Tools）即可一键编译打包：
 
-### 1. 直接打开已打包好的 App
-打包好的成品位于：
-```
-dist/DailyGoal.app
-```
-- 可直接在访达（Finder）中双击 `dist/DailyGoal.app` 打开；
-- 推荐将 `DailyGoal.app` 拖入 `/Applications`（应用程序）文件夹长期使用。
-
-### 2. 一键重新编译打包（仅需系统 Command Line Tools）
-如果你修改了 `DailyGoalApp/*.swift` 中的代码，只需在终端运行：
 ```bash
+git clone https://github.com/luot36607-lt/DailyGoalMac.git
+cd DailyGoalMac
 ./build_app.sh
 ```
-几秒钟即可重新生成签名完整的 `dist/DailyGoal.app`（调试模式可运行 `./build_app.sh Debug`）。如果日后安装了完整版 Xcode，也可以直接双击 `DailyGoal.xcodeproj` 打开调试。
+
+打包完成后，成品应用位于 `dist/DailyGoal.app`：
+- 可直接在终端运行 `open dist/DailyGoal.app` 或在访达（Finder）中双击打开；
+- 推荐将 `dist/DailyGoal.app` 拖入 `/Applications`（应用程序）文件夹长期常驻使用；
+- 如果安装了完整版 Xcode，也可以直接双击 `DailyGoal.xcodeproj` 按 `⌘R` 运行调试。
 
 ---
 
