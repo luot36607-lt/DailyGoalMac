@@ -1,0 +1,13 @@
+# 编译产物与本地打包目录
+dist/
+build/
+build_debug/
+DerivedData/
+
+# Xcode 用户本地状态
+*.xcodeproj/project.xcworkspace/
+*.xcodeproj/xcuserdata/
+xcuserdata/
+
+# macOS 系统文件
+.DS_Store
